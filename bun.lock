@@ -47,7 +47,7 @@
         "vue-router": "^5.3.1",
         "vue-virtual-scroller": "^3.0.5",
         "webamp": "^2.3.1",
-        "winamp-eqf": "^1.0.0",
+        "winamp-eqf": "^2.3.1",
       },
       "devDependencies": {
         "@bergbok/prettier-config": "^1.1.0",
@@ -85,7 +85,7 @@
     "ani-cursor": "^0.0.5",
     "butterchurn-presets": "3.0.0-beta.4",
     "webamp": "0.0.0-next-3a898b4",
-    "winamp-eqf": "^1.0.0",
+    "winamp-eqf": "^2.3.1",
   },
   "packages": {
     "@amandaghassaei/type-checks": ["@amandaghassaei/type-checks@1.1.1", "", {}, "sha512-bsKjjqnOCkCzsOvMsx79v2fuDfgs+OWy0fFyAdwWr8W1qcmfjr/RdUSaafrF1Hzl5aJE93qIRd/lOLiarS4VvA=="],
@@ -1920,7 +1920,7 @@
 
     "win-guid": ["win-guid@0.2.1", "", {}, "sha512-gEIQU4mkgl2OPeoNrWflcJFJ3Ae2BPd4eCsHHA/XikslkIVms/nHhvnvzIZV7VLmBvtFlDOzLt9rrZT+n6D67A=="],
 
-    "winamp-eqf": ["winamp-eqf@1.0.0", "", {}, "sha512-yUIb4+lTYBKP4L6nPXdDj1CQBXlJ+/PrNAkT1VbTAgeFjX8lPxAthsUE5NxQP4s8SO4YMJemsrErZ49Bh+/Veg=="],
+    "winamp-eqf": ["winamp-eqf@2.3.1", "", {}, "sha512-2SapEhdq2BPvsrxOIp4OgrsnnX5BpQy53G0RsU/eGfVL20Xh7ATPWsXlKahgZyZ7om3A0eYkInXjVv/8moVZvg=="],
 
     "wordwrapjs": ["wordwrapjs@5.1.1", "", {}, "sha512-0yweIbkINJodk27gX9LBGMzyQdBDan3s/dEAiwBOj+Mf0PPyWL6/rikalkv8EeD0E8jm4o5RXEOrFTP3NXbhJg=="],
 
