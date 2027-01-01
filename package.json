@@ -27,7 +27,7 @@
 		"@cloudflare/actors": "^0.0.1-beta.6",
 		"@cosmograph/cosmograph": "^2.4.1",
 		"@ruffle-rs/ruffle": "^0.6.0",
-		"@unhead/vue": "^3.1.0",
+		"@unhead/vue": "^3.5.5",
 		"@videojs-player/vue": "^1.0.0",
 		"@vuepic/vue-datepicker": "^14.0.0",
 		"@vueuse/core": "^15.1.0",
